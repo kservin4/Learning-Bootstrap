@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="css/bootstrap.css" rel="stylesheet">
+  <script src="js/bootstrap.bundle.js" defer></script>
+</head>
+<body>
+
+<!--navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Navbar</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Course</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            About
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <li><a class="dropdown-item" href="#">Course</a></li>
+            <li><a class="dropdown-item" href="#">Professor</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!--page header -->
+<div class="container-fluid bg-primary text-white p-3 mb-4">
+  <h1>Web Development Technologies</h1>
+</div>
+
+<!--grid system -->
+<div class="container">
+  <div class="row">
+    <div class="col-md-6">
+      <h3>Course Number:</h3>
+      <p>IT 353</p>
+    </div>
+    <div class="col-md-6">
+      <h3>Course Description:</h3>
+      <p>Web concepts, infrastructure, development technologies, multi-tiered program design and implementation, and current issues and trends.</p>
+    </div>
+    <div class="col-md-6">
+      <h3>Department:</h3>
+      <p>Information Technology</p>
+    </div>
+  </div>
+</div>
+
+<!--collapsible txt -->
+<div class="container my-4">
+  <p>
+    <a class="btn btn-secondary" data-bs-toggle="collapse" href="#collapseExample2" role="button" aria-expanded="false" aria-controls="collapseExample2">
+      Course Offerings
+    </a>
+  </p>
+  <div class="collapse" id="collapseExample2">
+    <div class="col-md-6">
+      <h3>Fall 2024</h3>
+    </div>
+    <div class="card card-body">
+      001 - Lecture (In Person): M W 5:00 PM - 6:30 PM , Matt Rutherford 3.00 hour(s) , Majors Only
+    </div>
+  </div>
+</div>
+
+<!--modal button -->
+<div class="container my-4">
+  <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal2">
+    What You Learn
+  </button>
+  
+  <!--modal -->
+  <div class="modal fade" id="exampleModal2" tabindex="-1" aria-labelledby="exampleModalLabel2" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="exampleModalLabel2">Languages</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          HTML, CSS, JavaScript
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- offcanvas -->
+<div class="container my-4">
+  <button class="btn btn-warning" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasExample" aria-controls="offcanvasExample">
+    Home
+  </button>
+
+  <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasExample" aria-labelledby="offcanvasExampleLabel">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title" id="offcanvasExampleLabel">IT Courses</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+      <p>IT 378</p>
+      <p>IT 276</p>
+      <p>IT 168</p>
+      <p>IT 327</p>
+      <p>IT 276</p>
+    </div>
+  </div>
+</div>
+
+<!--carousel -->
+<div id="carouselExampleIndicators" class="carousel slide my-4" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://logodix.com/logo/239100.jpg" class="d-block w-100" alt="..." style="width: 600px; height: auto; margin: 0 auto;">
+    </div>
+    <div class="carousel-item">
+      <img src="https://th.bing.com/th/id/OIP.TJT7z7w3baYO0ON-6RbaYAHaCx?rs=1&pid=ImgDetMain" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="https://th.bing.com/th/id/R.f8d4ce481ef2703ff9eff91f36a537d2?rik=e3hEpbi0xuDM4Q&pid=ImgRaw&r=0" class="d-block w-100" alt="..." style="width: 500px; height: auto; margin: 0 auto;">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<!--accordion -->
+<div class="container my-4">
+  <div class="accordion" id="accordionExample">
+    <div class="col-md-6">
+      <h3>Why learn Web Development</h3>
+    </div>
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingOne">
+        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+          High Demand and Career Opportunities
+        </button>
+      </h2>
+      <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+        <div class="accordion-body">
+            Booming Industry: With the continuous growth of the internet, businesses increasingly rely on websites and web applications, creating a strong demand for web developers.
+        </div>
+      </div>
+    </div>
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingTwo">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+          Accessible and Creative Problem-Solving
+        </button>
+      </h2>
+      <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
+        <div class="accordion-body">
+            Easy to Start: Web development is beginner-friendly, with abundant resources and tools like HTML, CSS, and JavaScript readily available for learning.
+        </div>
+      </div>
+    </div>
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingThree">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+          Future-Proof Skill Set
+        </button>
+      </h2>
+      <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+        <div class="accordion-body">
+            Relevance Across Industries: Almost every industry requires a web presence, making web development skills universally applicable.
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
